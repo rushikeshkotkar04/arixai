@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="hero">
+    <canvas id="ai-bg"></canvas>
+    <h1>Welcome to {{ company.name }}</h1>
+    <p>AI-powered solutions for the future</p>
+    <a href="#works" class="hero-btn">Explore Our Work</a>
+</section>
+
+<section class="works reveal" id="works">
+    <h2>Our Works</h2>
+    <div class="works-container">
+        {% for w in works %}
+        <div class="work-card">
+            <h3>{{ w.title }}</h3>
+            {% if w.link %}
+            <a href="{{ w.link }}" target="_blank" class="card-btn">Visit</a>
+            {% endif %}
+            <button class="card-btn learn-more"
+                    data-title="{{ w.title }}"
+                    data-desc="{{ w.description }}">
+                Learn More
+            </button>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="workModal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+    </div>
+</div>
+
+{% endblock %}

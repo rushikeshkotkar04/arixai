@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="contact-section reveal">
+    <h2>Contact Us</h2>
+
+    <div class="contact-container">
+
+        <div class="card-left contact-info">
+            <h3>{{ company.name }}</h3>
+            <p>Email: {{ company.email }}</p>
+            <p>Phone: {{ company.phone }}</p>
+            <p>{{ company.address }}</p>
+        </div>
+
+        <div class="card-right contact-form">
+            <h3>Send Message</h3>
+            <form method="POST">
+
+                <input name="name" placeholder="Your Name" required>
+                <input name="email" placeholder="Your Email" required>
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+
+                <button type="submit" class="card-btn">Send</button>
+            </form>
+        </div>
+
+    </div>
+</section>
+{% endblock %}
+
+<!--{% extends "base.html" %}-->
+<!--{% block content %}-->
+<!--<section class="contact-section reveal">-->
+<!--<h2>Contact Us</h2>-->
+
+<!--<div class="contact-container">-->
+<!--    <div class="card-left contact-info">-->
+<!--        <h3>{{ company.name }}</h3>-->
+<!--        <p>Email: {{ company.email }}</p>-->
+<!--        <p>Phone: {{ company.phone }}</p>-->
+<!--        <p>{{ company.address }}</p>-->
+<!--    </div>-->
+
+<!--    <div class="card-right contact-form">-->
+<!--        <h3>Send Message</h3>-->
+<!--        <input placeholder="Name">-->
+<!--        <input placeholder="Email">-->
+<!--        <textarea rows="4" placeholder="Message"></textarea>-->
+<!--        <button class="card-btn">Send</button>-->
+<!--    </div>-->
+<!--</div>-->
+<!--</section>-->
+<!--{% endblock %}-->

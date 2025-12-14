@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>{{ company.name }} | AI Solutions</title>
+<meta name="description" content="ArixAI builds cutting-edge AI products and automation solutions.">
+
+<meta property="og:title" content="ArixAI – AI Solutions">
+<meta property="og:description" content="Cutting-edge AI startup">
+<meta property="og:type" content="website">
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+        <a href="{{ url_for('index') }}">{{ company.name }}</a>
+    </div>
+    <ul class="nav-links">
+        {% if request.path != '/' %}
+        <li><a href="{{ url_for('index') }}">Home</a></li>
+        {% endif %}
+        {% if request.path != '/contact' %}
+        <li><a href="{{ url_for('contact') }}">Contact</a></li>
+        {% endif %}
+    </ul>
+</nav>
+
+{% block content %}{% endblock %}
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="admin-section">
+<h2>Add Work</h2>
+<form method="POST" class="admin-form">
+<input name="title" placeholder="Title">
+<input name="link" placeholder="Link">
+<textarea name="description" rows="3" placeholder="Description"></textarea>
+<button class="card-btn">Add</button>
+</form>
+</section>
+{% endblock %}

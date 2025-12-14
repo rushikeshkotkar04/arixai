@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="admin-section">
+<form method="POST" class="login-form">
+<h2>Admin Login</h2>
+<input name="username" placeholder="Username">
+<input name="password" type="password" placeholder="Password">
+<button class="card-btn">Login</button>
+<p style="color:red">{{ message }}</p>
+</form>
+</section>
+{% endblock %}

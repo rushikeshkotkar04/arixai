@@ -1,0 +1,24 @@
+{
+    "works": [
+        {
+            "title": "Hydrospark",
+            "description": "At HydroSpark Innovations, we are dedicated to manufacturing premium stainless steel (SS) hydraulic fittings, tube fittings, and hose fittings that meet the highest industry standards. Our expertise in precision engineering, combined with a strong commitment to quality-first manufacturing, ensures that we deliver reliable and durable solutions for various industries.",
+            "link": "https://hydrospark.org/"
+        },
+        {
+            "title": "CAI",
+            "description": "CAI",
+            "link": "https://CAI.org/"
+        }
+    ],
+    "admin": {
+        "username": "r@g.c",
+        "password": "r"
+    },
+    "company": {
+        "name": "ArixAI",
+        "email": "contact@arixai.com",
+        "phone": "+1 234 567 890",
+        "address": "123 AI Street, Tech City"
+    }
+}
